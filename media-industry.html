@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Media Industry Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #111;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+        }
+
+        .banner {
+            background: url('https://via.placeholder.com/1200x400') center/cover;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .section-title {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .grid {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            width: 30%;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        .video-section iframe {
+            width: 100%;
+            height: 200px;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media(max-width: 768px) {
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Global Media Network</h1>
+    <p>Your Trusted Source for News & Media</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">News</a>
+    <a href="#">Entertainment</a>
+    <a href="#">Videos</a>
+    <a href="#">Press</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="banner">
+    <h2>Breaking News & Latest Media Updates</h2>
+    <p>Stay updated with the world</p>
+</section>
+
+<div class="container">
+
+    <h2 class="section-title">Featured News</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Media Industry Growth</h3>
+            <p>Latest updates on global media expansion.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Digital Streaming Boom</h3>
+            <p>Streaming platforms dominate entertainment.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Social Media Trends</h3>
+            <p>New trends shaping digital journalism.</p>
+        </div>
+    </div>
+
+</div>
+
+<div class="container video-section">
+
+    <h2 class="section-title">Latest Videos</h2>
+    <div class="grid">
+        <div class="card">
+            <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY"></iframe>
+            <h3>Media Interview</h3>
+        </div>
+
+        <div class="card">
+            <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY"></iframe>
+            <h3>Industry Insights</h3>
+        </div>
+
+        <div class="card">
+            <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY"></iframe>
+            <h3>Behind the Scenes</h3>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Global Media Network | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
